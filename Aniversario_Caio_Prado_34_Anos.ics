@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Caio Prado//Convite 34//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aniversario-caio-34-20261229@convite
+DTSTAMP:20261218T190347Z
+DTSTART;TZID=America/Sao_Paulo:20261229T170000
+DTEND;TZID=America/Sao_Paulo:20261229T235900
+SUMMARY:Aniversário do Caio — 34 anos
+LOCATION:Rua Américo Prado\, 1010\, Jacutinga\, MG\, Brasil
+DESCRIPTION:Meu aniversário. E você está convidado! 34 anos. Algumas hi
+ stórias\, muitas histórias pela frente e uma ótima desculpa para reuni
+ r gente querida. Vamos celebrar!\nDas 17h às 23h59 (horário de Brasíli
+ a).\nConfirme presença: https://wr42r5g6zb-ship-it.github.io/caio34-fest
+ a-7k2m/rsvp.html
+URL:https://wr42r5g6zb-ship-it.github.io/caio34-festa-7k2m/
+END:VEVENT
+END:VCALENDAR
